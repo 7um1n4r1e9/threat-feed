@@ -663,3 +663,7 @@ browsermira.it.com
 BPHDTV.com
 deeporbitfuture.surf
 asianc.id
+personal.wpscdn.cn
+global-ksyun.wpscdn.cn
+global-hwc.wpscdn.cn
+fe-static.wpscdn.cn
