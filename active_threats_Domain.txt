@@ -673,3 +673,6 @@ sportflash.live
 oc.styledlankier.cyou
 todotttdk576.cfd
 blackboxrepack.com
+global.wps.com
+entry.wpscdn.com
+api.wps.com
