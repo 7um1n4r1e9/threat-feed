@@ -676,3 +676,4 @@ blackboxrepack.com
 global.wps.com
 entry.wpscdn.com
 api.wps.com
+params.wps.com
