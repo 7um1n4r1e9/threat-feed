@@ -679,3 +679,4 @@ api.wps.com
 params.wps.com
 kiingxross.com
 cdn.coredelivr.com
+bleakmidnight.com
