@@ -680,3 +680,8 @@ params.wps.com
 kiingxross.com
 cdn.coredelivr.com
 bleakmidnight.com
+i.jiancai008.com
+ftp.jiancai008.com
+site.jiancai008.com
+i.zhzy999.net
+x.trustx.cc
