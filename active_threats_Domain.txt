@@ -689,3 +689,4 @@ ethereum-rpc.publicnode.com
 verify.windows-upgrade.app
 kiingxross.com
 adoptionsanjose.com
+gethuman.com
